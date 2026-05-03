@@ -1,3 +1,3 @@
 # Lavish
 
-demo - project
+demo - project, Hello
